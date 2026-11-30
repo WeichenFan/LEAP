@@ -10,11 +10,14 @@
 </p>
 
 <p align="center">
-  <b>📄 Paper</b> (arXiv, coming soon) ·
+  <a href="https://arxiv.org/abs/2611.36564"><b>📄 Paper</b></a> ·
+  <a href="https://huggingface.co/papers/2611.36564"><b>🤗 HF Paper</b></a> ·
   <a href="https://lean-as-policy.github.io/"><b>Project Page</b></a> ·
   <a href="https://lean-as-policy.github.io/#video"><b>Video</b></a>
 </p>
 <p align="center">
+  <a href="https://arxiv.org/abs/2611.36564"><img src="https://img.shields.io/badge/arXiv-2611.36564-b31b1b.svg" alt="arXiv"></a>
+  <a href="https://huggingface.co/papers/2611.36564"><img src="https://img.shields.io/badge/%F0%9F%A4%97-HF_Paper-ffc107.svg" alt="Hugging Face paper"></a>
   <a href="https://lean-as-policy.github.io/"><img src="https://img.shields.io/badge/Project-Page-7762b6.svg" alt="Project page"></a>
   <a href="https://lean-lang.org/"><img src="https://img.shields.io/badge/Lean-4-527da6.svg" alt="Lean 4"></a>
   <img src="https://img.shields.io/badge/Code-coming_soon-519981.svg" alt="Code coming soon">
@@ -112,12 +115,10 @@ Watch this repository or the [project page](https://lean-as-policy.github.io/) f
 @article{Fan2026LEAP,
   title   = {{LEAP}: Lean as Policy for Verifiable Robot Control},
   author  = {Fan, Weichen and Hu, Kairui and Diao, Haiwen and Hu, Siyuan and Wang, Ziyi and Huang, Ziqi and Liu, Ziwei},
-  journal = {arXiv preprint},
+  journal = {arXiv preprint arXiv:2611.36564},
   year    = {2026}
 }
 ```
-
-The arXiv identifier will be added when the paper is released.
 
 ## Acknowledgements and license
 
